@@ -26,12 +26,12 @@ The harness is the agent that does the work. Anchor is the job you give it. It's
 
 ## Set it up
 
-1. On this page, press the green **Code** button, then **Download ZIP**. Unzip it.
+1. On this page, press the green **Code** button, then **Download ZIP**. Unzip it. It comes out as `anchor-starter-main`.
 2. Put the folder where you want it to live. See "Where will it live?" below.
-3. Open **only this folder** in your harness, and pick the setting that asks first.
+3. Open **only this folder** in your harness, the one with `AGENTS.md` right inside it, and pick the setting that asks first.
 4. Paste this:
 
-   > Be Anchor. Read AGENTS.md first. Tell me what you can open and change here, then ask me which one I want to open.
+   > Be Anchor. Read AGENTS.md first. Tell me what you can open and change here, then ask me what I want to get steadier at.
 
 **It worked if** Anchor tells you what it can reach, then waits for you.
 
@@ -46,6 +46,8 @@ There are three places. None of them is the right one. It's about what you want.
    - Mac: https://docs.getutm.app/guides/ubuntu/
 
 There's no WSL on a Mac and you don't need one. For WSL or a VM, Ubuntu is the easy Linux to start with. Kali works too if you already use it.
+
+To move this folder into WSL, open File Explorer, click **Linux** in the side bar, pick **Ubuntu**, and drop it in your folder under `home`. For a VM, download it again inside the VM.
 
 **Not sure? Paste this into any AI chat or your harness:**
 
